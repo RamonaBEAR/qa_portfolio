@@ -1,0 +1,11 @@
+Examples of defects identified, documented, and tracked through resolution.
+
+### Defect Documentation Includes
+- Defect ID
+- Severity
+- Priority
+- Reproduction Steps
+- Expected Result
+- Actual Result
+- Screenshots
+- Resolution Status
